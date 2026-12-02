@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Himachal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Wander<span>Himachal</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#itinerary">Itinerary</a></li>
+                <li><a href="#contact">Plan Trip</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover the Land of Snow</h1>
+            <p>Your complete travel guide to mountains, valleys, and adventure in Himachal Pradesh.</p>
+            <a href="#destinations" class="btn">Explore Places</a>
+        </div>
+    </section>
+
+    <main class="container">
+
+  
+        <section id="destinations" class="section">
+            <h2 class="section-title">Top Destinations</h2>
+            <div class="card-grid">
+                
+                <article class="card">
+                    <img src="https://api.trekthehimalayas.com/images/ArticleImages/Article/1da091501f1b46208aab32584362ca67.webp" alt="Manali Mountains">
+                    <div class="card-body">
+                        <h3>Manali</h3>
+                        <p>Famous for snow-capped peaks, Solang Valley adventure sports, and cozy riverside cafes.</p>
+                        <span class="tag">Best Time: Oct - June</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpXmarIFT79dpnBwYSYSL-MYRPYyxw3SbRrtOLPS4cdQ&s=10" alt="Shimla Hills">
+                    <div class="card-body">
+                        <h3>Shimla</h3>
+                        <p>The Queen of Hills known for colonial architecture, Mall Road, and scenic toy train rides.</p>
+                        <span class="tag">Best Time: March - June</span>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZS4Cx8BPiefAbXPfc7InQWK10yom-I9JIvfBV-ZjSnA&s=10" alt="Spiti Valley">
+                    <div class="card-body">
+                        <h3>Spiti Valley</h3>
+                        <p>A cold desert mountain valley offering ancient monasteries, starry skies, and thrilling road trips.</p>
+                        <span class="tag">Best Time: May - Oct</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="itinerary" class="section">
+            <h2 class="section-title">Suggested 4-Day Trip Itinerary</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Location</th>
+                            <th>Key Activities</th>
+                            <th>Estimated Budget</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Day 1</td>
+                            <td>Shimla</td>
+                            <td>Mall Road walk, Jakhu Temple, Ridge sunset</td>
+                            <td>₹3,500</td>
+                        </tr>
+                        <tr>
+                            <td>Day 2</td>
+                            <td>Kufri & Narkanda</td>
+                            <td>Himalayan Nature Park, apple orchards, scenic drive</td>
+                            <td>₹4,000</td>
+                        </tr>
+                        <tr>
+                            <td>Day 3</td>
+                            <td>Manali</td>
+                            <td>Hadimba Temple, Old Manali cafes, Vashisht hot springs</td>
+                            <td>₹4,500</td>
+                        </tr>
+                        <tr>
+                            <td>Day 4</td>
+                            <td>Solang Valley</td>
+                            <td>Paragliding, cable car ride, departure</td>
+                            <td>₹5,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+
+        <section id="contact" class="section">
+            <h2 class="section-title">Plan Your Trip</h2>
+            <form class="travel-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="destination">Preferred Destination</label>
+                    <select id="destination">
+                        <option value="full">Complete Himachal Tour</option>
+                        <option value="manali">Manali</option>
+                        <option value="shimla">Shimla</option>
+                        <option value="spiti">Spiti Valley</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Travel Date</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Special Requests</label>
+                    <textarea id="notes" rows="4" placeholder="Tell us about group size, hotel preference, etc."></textarea>
+                </div>
+
+                <button type="submit" class="btn submit-btn">Submit Inquiry</button>
+            </form>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p> 2026 WanderHimachal Travel Guide </p>
+    </footer>
+
+</body>
+</html>
